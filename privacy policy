@@ -1,0 +1,35 @@
+Privacy Policy for SURGE
+
+Last updated: November 29, 2026
+
+How the app uses your information
+
+SURGE connects to the Plex or Jellyfin account and media server you choose to browse and play your media. Your account provider and server receive the requests needed for sign-in, library browsing, playback, and actions you take in the app. Their handling of that information is governed by their own privacy policies and your server settings.
+
+SURGE does not operate an account service or media relay, and we do not receive your sign-in credentials, library contents, or playback history through an app-operated server. The app has no advertising, analytics, or tracking SDKs.
+
+Information stored on your device
+
+Plex and Jellyfin access tokens are stored in the device Keychain and are not included in iCloud Keychain synchronization. Passwords entered for Jellyfin sign-in are not saved. The app also stores your selected server and account details, preferences, playback state, library metadata, artwork and other caches, and any media you choose to download on your device. Some of this information can identify your account or describe your media activity.
+
+Signing out removes the saved access token and signed-in identity for that provider. You can clear cached artwork and remove downloaded media from the app. Deleting the app removes its app files, but iOS may retain Keychain items after an app is deleted; sign out before deletion if you want the app to remove its saved token.
+
+SharePlay
+
+If you start or join SharePlay, Apple’s GroupActivities service shares the media title, optional subtitle, media and server identifiers, and upcoming song identifiers with the other people in the session so playback can stay in sync. Each participant connects to the Plex server with their own account. SURGE does not send your Plex access token through SharePlay. SharePlay is optional and is subject to Apple’s privacy practices.
+
+Network security
+
+Connections to internet hostnames use HTTPS. For a server on a local network or reached by IP address, the app also permits HTTP when you configure that server address. HTTP traffic is not encrypted, so use HTTPS when available, especially outside a trusted network.
+
+Purchases
+
+In-app purchases and subscriptions are processed by Apple through the App Store. We do not receive your payment card information or Apple ID credentials.
+
+Children
+
+We do not knowingly collect personal information from children through an app-operated service.
+
+Questions
+
+For privacy questions, contact us through the project’s GitHub issues page.
